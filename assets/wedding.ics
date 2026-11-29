@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BT Wedding 2026//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bt-wedding-20261205@npsnapasin-eng.github.io
+DTSTAMP:20261129T000000Z
+DTSTART:20261205T080000Z
+DTEND:20261205T140000Z
+SUMMARY:งานแต่งงาน Napasin & Nitchanan
+LOCATION:De Nine Colonial\, Samut Prakan
+DESCRIPTION:พิธีไทย 15:00 · งานฉลองช่วงค่ำ 17:30\nhttps://npsnapasin-eng.github.io/btwedding2026/
+URL:https://npsnapasin-eng.github.io/btwedding2026/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:พรุ่งนี้งานแต่งงาน Napasin & Nitchanan
+END:VALARM
+END:VEVENT
+END:VCALENDAR
